@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2d25">
+  <title>نور | القرآن والأذكار</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">ن</span><span><b>نور</b><small>رفيق رحلتك مع القرآن</small></span></a>
+    <nav class="nav">
+      <button class="nav-link active" data-view="home">الرئيسية</button>
+      <button class="nav-link" data-view="quran">القرآن الكريم</button>
+      <button class="nav-link" data-view="azkar">الأذكار</button>
+      <button class="nav-link" data-view="duaa">أدعية</button>
+    </nav>
+  </header>
+  <main>
+    <section id="homeView">
+      <div class="hero">
+        <div>
+          <span class="eyebrow">سكينة للقلب ونور للطريق</span>
+          <h1>وَرَتِّلِ الْقُرْآنَ <em>تَرْتِيلاً</em></h1>
+          <p>مساحتك اليومية للقرآن والأذكار والدعاء.</p>
+          <button class="primary" data-go="quran">ابدأ القراءة ←</button>
+        </div>
+        <div class="quran-mark">۞</div>
+      </div>
+      <div class="cards">
+        <button class="card" data-go="quran"><b>القرآن الكريم</b><small>تصفح السور واستمع للتلاوة</small></button>
+        <button class="card" data-go="azkar"><b>الأذكار</b><small>أذكار الصباح والمساء</small></button>
+        <button class="card" data-go="duaa"><b>أدعية للمتوفين</b><small>دعاء وصدقة عن أحبابك</small></button>
+      </div>
+    </section>
+    <section id="appView" hidden>
+      <div class="view-head"><div><span id="viewEyebrow"></span><h2 id="viewTitle"></h2></div><button id="backHome" class="text-btn">العودة للرئيسية</button></div>
+      <div id="viewContent"></div>
+    </section>
+  </main>
+  <footer>اللهم اجعل القرآن ربيع قلوبنا ونور صدورنا</footer>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
